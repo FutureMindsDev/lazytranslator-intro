@@ -95,6 +95,9 @@ export default function Home() {
                 {t("hero_sub")}
               </p>
               <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row lg:justify-start">
+                <a href="#download" className="inline-flex h-12 items-center justify-center rounded-full bg-gradient-to-r from-terracotta to-amber px-7 text-sm font-semibold text-accent-foreground shadow-md transition-transform hover:scale-[1.03]">
+                  {t("download_btn")}
+                </a>
                 <a href="#how" className="inline-flex h-12 items-center justify-center rounded-full border border-border bg-card px-7 text-sm font-semibold transition-colors hover:bg-muted">
                   {t("how_it_works")}
                 </a>
