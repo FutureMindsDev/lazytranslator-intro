@@ -1,6 +1,4 @@
 "use client";
-import { useState, useEffect } from "react";
-import Link from "next/link";
 import Image from "next/image";
 import { FadeIn, Reveal, Stagger, StaggerItem } from "@/components/Animate";
 import type { OptionItem } from "@/components/ui/option-cards";
@@ -24,17 +22,6 @@ const steps = [
 
 export default function Home() {
   const { t } = useT();
-  const [downloadCount, setDownloadCount] = useState<number | null>(null);
-
-  useEffect(() => {
-    fetch("https://api.github.com/repos/FutureMindsDev/homebrew-lazytranslator/releases/latest")
-      .then((r) => r.json())
-      .then((d) => {
-        const asset = (d.assets || []).find((a: any) => a.name?.includes("macos-arm64.dmg"));
-        if (asset) setDownloadCount(asset.download_count);
-      })
-      .catch(() => {});
-  }, []);
 
   const downloadOptions: OptionItem[] = [
     {
@@ -59,7 +46,7 @@ export default function Home() {
             <li>Drag LazyTranslator.app into your Applications folder.</li>
             <li>
               Open Terminal (press Command + Spacebar to open Spotlight, type
-              "Terminal", and press Enter), then run:
+              &quot;Terminal&quot;, and press Enter), then run:
               <CodeBlock code="xattr -cr /Applications/LazyTranslator.app" />
             </li>
             <li>Launch LazyTranslator from Applications.</li>
@@ -79,7 +66,7 @@ export default function Home() {
       ],
       details: (
         <div className="space-y-3 text-sm">
-          <p>Install via Homebrew (if you haven't installed Homebrew yet, install it from <a href="https://brew.sh" target="_blank" rel="noopener noreferrer" className="text-primary underline">brew.sh</a>), then still run the xattr command:</p>
+          <p>Install via Homebrew (if you haven&apos;t installed Homebrew yet, install it from <a href="https://brew.sh" target="_blank" rel="noopener noreferrer" className="text-primary underline">brew.sh</a>), then still run the xattr command:</p>
           <CodeBlock
             code={`brew install --cask FutureMindsDev/lazytranslator/lazytranslator\nxattr -cr /Applications/LazyTranslator.app`}
           />
@@ -108,9 +95,6 @@ export default function Home() {
                 {t("hero_sub")}
               </p>
               <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row lg:justify-start">
-                <a href="https://github.com/FutureMindsDev/homebrew-lazytranslator/releases/latest" className="inline-flex h-12 items-center justify-center rounded-full bg-gradient-to-r from-terracotta to-amber px-7 text-sm font-semibold text-accent-foreground shadow-md transition-transform hover:scale-[1.03]">
-                  {t("download_btn")}
-                </a>
                 <a href="#how" className="inline-flex h-12 items-center justify-center rounded-full border border-border bg-card px-7 text-sm font-semibold transition-colors hover:bg-muted">
                   {t("how_it_works")}
                 </a>
@@ -201,11 +185,16 @@ export default function Home() {
             <a href="https://github.com/FutureMindsDev/homebrew-lazytranslator/releases/latest" target="_blank" rel="noopener noreferrer" className="inline-flex h-12 w-full items-center justify-center rounded-full bg-gradient-to-r from-terracotta to-amber text-sm font-semibold text-accent-foreground shadow-md transition-transform hover:scale-[1.03]">
               {t("download_btn")}
             </a>
-            {downloadCount !== null && (
-              <p className="mt-3 text-center text-xs text-muted-foreground">
-                {downloadCount.toLocaleString()} {t("downloads_count")}
-              </p>
-            )}
+            <div className="mt-3 flex justify-center">
+              <a href="https://github.com/FutureMindsDev/homebrew-lazytranslator/releases" target="_blank" rel="noopener noreferrer">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src="https://img.shields.io/github/downloads/FutureMindsDev/homebrew-lazytranslator/total?style=flat-square&color=4F46E5"
+                  alt={t("downloads_count")}
+                  loading="lazy"
+                />
+              </a>
+            </div>
             <p className="mt-4 text-center text-sm text-muted-foreground">
               {t("install_1")}
             </p>

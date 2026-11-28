@@ -11,7 +11,7 @@ import fr from "@/i18n/fr.json";
 import de from "@/i18n/de.json";
 import ar from "@/i18n/ar.json";
 
-const dictionaries: Record<string, any> = { en, my, es, hi, zh, ja, ko, fr, de, ar };
+const dictionaries: Record<string, Record<string, string>> = { en, my, es, hi, zh, ja, ko, fr, de, ar };
 
 export const LANGUAGES = [
   { code: "en", label: "English" },
@@ -33,6 +33,7 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
   const [lang, setLangState] = useState("en");
   useEffect(() => {
     const saved = localStorage.getItem("lt-lang");
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     if (saved && dictionaries[saved]) setLangState(saved);
   }, []);
   const setLang = (l: string) => {
