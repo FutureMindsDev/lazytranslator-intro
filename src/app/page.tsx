@@ -105,7 +105,7 @@ export default function Home() {
             </FadeIn>
             <FadeIn delay={0.15} className="relative">
               <div className="absolute -inset-6 -z-10 rounded-[2.5rem] bg-gradient-to-tr from-terracotta/25 via-amber/20 to-violet/25 blur-3xl" />
-              <Image src="/hero.jpg" alt="LazyBear" width={800} height={600} className="h-auto w-full rounded-3xl border border-border object-cover shadow-2xl" />
+              <Image src="/hero-book.jpg" alt="LazyBear reading a book" width={2048} height={2048} className="h-auto w-full rounded-3xl border border-border object-cover shadow-2xl" />
             </FadeIn>
           </div>
         </div>
