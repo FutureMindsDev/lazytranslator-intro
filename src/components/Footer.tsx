@@ -30,8 +30,8 @@ export default function Footer() {
               <li><a href="https://github.com/FutureMindsDev/homebrew-lazytranslator" target="_blank" rel="noopener noreferrer" className="hover:text-foreground">GitHub repository</a></li>
               <li><a href="/privacy" className="hover:text-foreground">Privacy Policy</a></li>
               <li><a href="/terms" className="hover:text-foreground">Terms of Service</a></li>
-              <li><a href="mailto:support@lazytranslator.app" className="hover:text-foreground">Contact</a></li>
-              <li><a href="https://twitter.com/lazytranslator" target="_blank" rel="noopener noreferrer" className="hover:text-foreground">Twitter/X</a></li>
+              <li><a href="mailto:futuremindsdev@outlook.com" className="hover:text-foreground">Contact</a></li>
+              <li><a href="https://futuremindsdev.vercel.app/" target="_blank" rel="noopener noreferrer" className="hover:text-foreground">About Us</a></li>
             </ul>
           </div>
         </div>
