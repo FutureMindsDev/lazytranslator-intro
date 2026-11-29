@@ -19,7 +19,7 @@ export default function PageShell({
         {subtitle ? (
           <p className="mt-4 max-w-2xl text-lg text-muted-foreground">{subtitle}</p>
         ) : null}
-        <div className="mt-10">{children}</div>
+        {children}
       </div>
     </div>
   );
