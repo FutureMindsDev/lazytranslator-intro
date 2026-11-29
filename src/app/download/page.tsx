@@ -63,7 +63,7 @@ export default function DownloadPage() {
 
   return (
     <PageShell title={t("download_title")} subtitle={t("download_sub")}>
-      <section className="border-y border-border bg-gradient-to-br from-amber/15 via-terracotta/10 to-violet/15">
+      <section className="border-y border-border">
         <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6">
           <div className="mt-10 mx-auto max-w-4xl">
             <a href="https://github.com/FutureMindsDev/homebrew-lazytranslator/releases/latest" target="_blank" rel="noopener noreferrer" className="inline-flex h-12 w-full items-center justify-center rounded-full bg-gradient-to-r from-terracotta to-amber text-sm font-semibold text-accent-foreground shadow-md transition-transform hover:scale-[1.03]">
