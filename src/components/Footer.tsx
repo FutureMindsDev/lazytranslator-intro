@@ -19,17 +19,18 @@ export default function Footer() {
             <h3 className="text-sm font-semibold">Pages</h3>
             <ul className="mt-3 space-y-2 text-sm text-muted-foreground">
               <li><Link href="/" className="hover:text-foreground">Home</Link></li>
-              <li><a href="#features" className="hover:text-foreground">Features</a></li>
-              <li><a href="#privacy" className="hover:text-foreground">Privacy</a></li>
-              <li><a href="#download" className="hover:text-foreground">Download</a></li>
+              <li><Link href="/features" className="hover:text-foreground">Features</Link></li>
+              <li><Link href="/how-it-works" className="hover:text-foreground">How it works</Link></li>
+              <li><Link href="/privacy" className="hover:text-foreground">Privacy</Link></li>
+              <li><Link href="/download" className="hover:text-foreground">Download</Link></li>
             </ul>
           </div>
           <div>
             <h3 className="text-sm font-semibold">Resources</h3>
             <ul className="mt-3 space-y-2 text-sm text-muted-foreground">
               <li><a href="https://github.com/FutureMindsDev/homebrew-lazytranslator" target="_blank" rel="noopener noreferrer" className="hover:text-foreground">GitHub repository</a></li>
-              <li><a href="/privacy" className="hover:text-foreground">Privacy Policy</a></li>
-              <li><a href="/terms" className="hover:text-foreground">Terms of Service</a></li>
+              <li><Link href="/privacy" className="hover:text-foreground">Privacy Policy</Link></li>
+              <li><Link href="/terms" className="hover:text-foreground">Terms of Service</Link></li>
               <li><a href="mailto:futuremindsdev@outlook.com" className="hover:text-foreground">Contact</a></li>
               <li><a href="https://futuremindsdev.vercel.app/" target="_blank" rel="noopener noreferrer" className="hover:text-foreground">About Us</a></li>
             </ul>
